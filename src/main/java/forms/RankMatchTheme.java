@@ -1,7 +1,5 @@
 package forms;
 
-import jdk.jshell.Snippet;
-
 import javax.swing.*;
 import javax.swing.border.LineBorder;
 import java.awt.*;
@@ -31,19 +29,6 @@ public final class RankMatchTheme {
     private static final String HOVER_INSTALLED = "rankmatch.hover";
     static final String PRIMARY_BUTTON = "rankmatch.primaryButton";
     static final String HEADING_SIZE = "rankmatch.headingSize";
-
-    public static void install() {
-        UIManager.put("Panel.background", RICH_BLACK);
-        UIManager.put("OptionPane.background", RICH_BLACK);
-        UIManager.put("OptionPane.messageForeground", TEXT);
-        UIManager.put("Label.font", BODY_FONT);
-        UIManager.put("Button.font", BASE_FONT);
-        UIManager.put("TextField.font", BODY_FONT);
-        UIManager.put("ComboBox.font", BODY_FONT);
-        UIManager.put("Button.disabledText", MUTED);
-        UIManager.put("ToolTip.background", CETACEAN_BLUE);
-        UIManager.put("ToolTip.foreground", TEXT);
-    }
 
     public static void applyTheme(Container formContents) {
         for (Component content : formContents.getComponents()) {

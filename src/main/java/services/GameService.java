@@ -20,7 +20,7 @@ public class GameService {
 
     private boolean isInteger(String playerCount) {
         try {
-            int num = Integer.parseInt(playerCount.trim());
+            Integer.parseInt(playerCount.trim());
             return true;
         } catch(Exception e) {
             return false;

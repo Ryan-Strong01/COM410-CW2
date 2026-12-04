@@ -5,7 +5,6 @@ import services.GameService;
 
 import javax.swing.*;
 import java.awt.*;
-import java.util.Locale;
 
 public class Game extends JFrame {
 

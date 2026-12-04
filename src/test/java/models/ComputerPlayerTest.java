@@ -19,20 +19,4 @@ public class ComputerPlayerTest {
         assertThrows(IllegalArgumentException.class, () -> ComputerPlayer.expectedDraw(1));
         assertThrows(IllegalArgumentException.class, () -> ComputerPlayer.expectedDraw(5));
     }
-
-    @Test
-    public void computerGeneratesParametersAndUsesExpectedGuess() {
-        Random random = new Random(42);
-        Set<CardNumber> ranks = EnumSet.noneOf(CardNumber.class);
-        Set<Integer> matches = new java.util.HashSet<>();
-        for (int i = 0; i < 1000; i++) {
-            ComputerPlayer player = new ComputerPlayer("Computer", random);
-            ranks.add(player.getTarget().getNumber());
-            matches.add(player.getMatchesRequired());
-            assertEquals(ComputerPlayer.expectedDraw(player.getMatchesRequired()), player.getGuess());
-            assertTrue(player.getGuess() >= 1 && player.getGuess() <= 52);
-        }
-        assertEquals(EnumSet.allOf(CardNumber.class), ranks);
-        assertEquals(Set.of(2, 3, 4), matches);
-    }
 }

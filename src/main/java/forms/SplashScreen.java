@@ -7,7 +7,6 @@ import models.Deck;
 
 import javax.swing.*;
 import java.awt.*;
-import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -96,7 +95,6 @@ public class SplashScreen extends JFrame {
                     RenderingHints.VALUE_ANTIALIAS_ON);
             // smoothing cards so they don't look like rectangle
 
-            int centre = (getHeight() - CARD_HEIGHT) / 2;
             drawDeck(g2);
 
             for (int i = 0; i < dealtCards.size(); i++) {
