@@ -19,6 +19,7 @@ public final class Deck {
     public Deck() {
         cards = new ArrayList<>();
         initialiseDeck();
+        shuffleDeck();
     }
 
     private void initialiseDeck() {
